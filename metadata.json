@@ -1,0 +1,8 @@
+{
+  "name": "NexusCode Academy",
+  "description": "High-end technology school for the next generation of tech leaders. Specializing in Web Dev, Data Science, Cybersecurity, and AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

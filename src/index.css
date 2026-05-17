@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+
+  --color-navy-deep: #0A0F2C;
+  --color-cyan-electric: #00D4FF;
+  --color-soft-white: #F0F4FF;
+  --color-accent-gold: #FFD700;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+
+  --shadow-glow-cyan: 0 0 15px rgba(0, 212, 255, 0.4);
+  --shadow-glow-gold: 0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+@layer base {
+  body {
+    @apply bg-navy-deep text-soft-white font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-cyan-electric text-navy-deep font-bold rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-glow-cyan active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 border border-cyan-electric text-cyan-electric font-bold rounded-lg transition-all duration-300 hover:bg-cyan-electric/10 hover:shadow-glow-cyan;
+  }
+
+  .btn-ghost {
+    @apply px-6 py-3 text-soft-white font-medium hover:text-cyan-electric transition-colors;
+  }
+
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 transition-all duration-300;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-cyan-electric to-blue-400 bg-clip-text text-transparent;
+  }
+
+  .section-header {
+    @apply relative mb-12 inline-block after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-1/2 after:h-1 after:bg-cyan-electric;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
